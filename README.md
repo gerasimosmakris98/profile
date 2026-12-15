@@ -5,7 +5,7 @@
 **Senior FinTech Consultant & Web Developer · Double Master's in MBA & FinTech**  
 *Madrid, Spain · Worldwide Remote · English · Ελληνικά · Español*
 
-`g-makris.com` Platform **`v2.16.1`** · `10+` Years FinTech & Banking Operations · Full-Stack Next.js, TypeScript & AI Systems
+`g-makris.com` Platform **`v2.16.2`** · `10+` Years FinTech & Banking Operations · Full-Stack Next.js, TypeScript & AI Systems
 
 [Website (`g-makris.com`)](https://g-makris.com) · [Work & Case Studies (`130`)](https://g-makris.com/work) · [Services & Blueprints (`19`)](https://g-makris.com/services) · [About & Resume](https://g-makris.com/resume) · [Bio & Links](https://g-makris.com/bio)
 
@@ -36,7 +36,7 @@ This repository serves as both the **public organization profile** and an **open
 
 ---
 
-## Live Platform Snapshot (`g-makris.com` — `v2.16.1`)
+## Live Platform Snapshot (`g-makris.com` — `v2.16.2`)
 
 - **Consolidated Two-Hub Architecture:**
   - [`/work`](https://g-makris.com/work) (**`130` unified entries**): `44` Case Studies (live platforms, historical client architectures, and private R&D prototypes with interactive Before/After evolution) + `86` versioned Technical Articles, connected via symmetric *Case Study ↔ Story* callouts and permanent `308` continuity from legacy `/portfolio/*` and `/blog/*` routes.
@@ -67,3 +67,4 @@ npm test
 - **LinkedIn (`g-makris.com`):** [linkedin.com/company/g-makris-com](https://www.linkedin.com/company/g-makris-com)
 - **WhatsApp Business:** [+34 657 205 954](https://wa.me/34657205954)
 - **GitHub Organization:** [github.com/gerasimosmakris98](https://github.com/gerasimosmakris98)
+- **GitHub Profile Repo (Public Sample):** [github.com/gerasimosmakris98/profile](https://github.com/gerasimosmakris98/profile)
