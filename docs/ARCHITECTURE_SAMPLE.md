@@ -1,4 +1,4 @@
-# g-makris.com — Reference Engineering Architecture (`v2.16.1`)
+# g-makris.com — Reference Engineering Architecture (`v2.16.2`)
 
 This document outlines the production architecture patterns used in `g-makris.com` for technical reviewers, hiring teams, and engineering partners.
 
@@ -15,7 +15,7 @@ Primary routes (`/`, `/work`, `/work/[slug]`, `/services`, `/services/[slug]`, `
 - Shared card/list/grid/detail chrome lives once under Rule 0 primitives (`ContentCollectionGrid`, `CollectionToolbar`, `SegmentedControl`, `DetailPageShell`, `DetailSequenceNav`, `CompanionPairCallout`, `UniversalTableOfContents` synchronized with bottom-right `FloatingSectionNav`).
 - Interactive Starter Blueprints (`tpl-001`..`tpl-013`) break uniform template boilerplate via `PilotBespokeLayouts.tsx` (**8 distinct navigation shells**: `ide-rail`, `broadsheet`, `hero-glass`, `swiss-sidebar`, `spine-editorial`, `zen-minimal`, `bottom-dock`, `brutalist-poster`) rendered inside one merged `#template-preview` live showcase (`Desktop` + `390px Mobile`, `Dark` + `Light`, `EN`/`EL`/`ES`).
 
-## 3. Accessibility & Visual Token Architecture (`accessibility-v2.3` · `v2.16.1`)
+## 3. Accessibility & Visual Token Architecture (`accessibility-v2.3` · `v2.16.2`)
 
 - Calibrated CSS custom properties unite **Dark Matte Obsidian** (`--primary: 34 40% 74%` Champagne Gold) and **Light Warm Limestone** (`--primary: 28 50% 33%` Burnished Bronze on `42 44% 99%` parchment elevation) while guaranteeing `WCAG AA/AAA` contrast (`>= 6.19:1` Light, `>= 10.46:1` Dark) and **`21:1`** pure `#000`/`#FFF`/`#FF0` High Contrast overrides.
 - Eight Accessibility toggles synchronize bidirectionally between global UI state and `/legal/accessibility` (`accessibility-v2.3`).
