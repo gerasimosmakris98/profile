@@ -1,0 +1,13 @@
+{
+  "name": "g-makris-public-sample",
+  "version": "2.15.2",
+  "private": true,
+  "type": "module",
+  "description": "Public profile & engineering architecture sample for gerasimosmakris98 (g-makris.com v2.15.2)",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/sample.test.mjs"
+  }
+}
