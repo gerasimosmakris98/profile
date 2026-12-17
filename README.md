@@ -5,7 +5,7 @@
 **Senior FinTech Consultant & Web Developer · Double Master's in MBA & FinTech**  
 *Madrid, Spain · Worldwide Remote · English · Ελληνικά · Español*
 
-`g-makris.com` Platform **`v2.17.0`** · `10+` Years FinTech & Banking Operations · Full-Stack Next.js, TypeScript & AI Systems
+`g-makris.com` Platform **`v2.17.1`** · FinTech & Banking Operations (`2020–Present`) · Full-Stack Next.js, TypeScript & AI Systems
 
 [Website (`g-makris.com`)](https://g-makris.com) · [Work & Case Studies (`130`)](https://g-makris.com/work) · [Services & Blueprints (`19`)](https://g-makris.com/services) · [About & Resume](https://g-makris.com/resume) · [Bio & Links](https://g-makris.com/bio)
 
@@ -27,7 +27,7 @@ This repository serves as both the **public organization profile** and an **open
 
 ---
 
-## Executive & Domain Background (`10+` Years)
+## Executive & Domain Background
 
 - **FinTech & Banking Operations:** Hands-on delivery across **Fenergo (FenX / CLM)** configuration, **KYC/AML**, fraud risk controls, and banking operations alongside teams at **Davies Group**, **HBX Group**, **Ebury**, **Plutus**, **Viva.com**, **National Bank of Greece**, and **Piraeus Bank**.
 - **Full-Stack Web & AI Engineering (Since 2021):** Production **Next.js 16 (App Router)**, **React 19**, **TypeScript**, **Tailwind CSS**, and **Cloud Firestore / Firebase App Hosting** architectures with practical AI workflows, bilingual/trilingual SEO (`EN-GB` / `EL-GR` / `ES-ES`), and Lighthouse **`100` Accessibility · `100` Best Practices · `100` SEO**.
@@ -36,7 +36,7 @@ This repository serves as both the **public organization profile** and an **open
 
 ---
 
-## Live Platform Snapshot (`g-makris.com` — `v2.17.0`)
+## Live Platform Snapshot (`g-makris.com` — `v2.17.1`)
 
 - **Consolidated Two-Hub Architecture:**
   - [`/work`](https://g-makris.com/work) (**`130` unified entries**): `44` Case Studies (live platforms, historical client architectures, and private R&D prototypes with interactive Before/After evolution) + `86` versioned Technical Articles, connected via symmetric *Case Study ↔ Story* callouts and permanent `308` continuity from legacy `/portfolio/*` and `/blog/*` routes.
