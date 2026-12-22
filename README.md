@@ -5,7 +5,7 @@
 **Senior FinTech Consultant & Web Developer · Double Master's in MBA & FinTech**  
 *Madrid, Spain · Worldwide Remote · English · Ελληνικά · Español*
 
-`g-makris.com` Platform **`v2.18.0`** · FinTech & Banking Operations (`2020–Present`) · Full-Stack Next.js, TypeScript & AI Systems
+`g-makris.com` Platform **`v2.19.0`** · FinTech & Banking Operations (`2020–Present`) · Full-Stack Next.js, TypeScript & AI Systems
 
 [Website (`g-makris.com`)](https://g-makris.com) · [Work & Case Studies (`130`)](https://g-makris.com/work) · [Services & Blueprints (`19`)](https://g-makris.com/services) · [About & Resume](https://g-makris.com/resume) · [Bio & Links](https://g-makris.com/bio)
 
@@ -22,7 +22,7 @@ This repository serves as both the **public organization profile** and an **open
 |---|---|
 | [`src/content-governance.ts`](./src/content-governance.ts) | Compile-time & runtime **5-domain metadata governance** (`blog`, `project`, `service`, `template`, `legal`), truthful version guards (never fabricating versions from IDs), and pin-first recency sorting. |
 | [`src/concierge-adapter.ts`](./src/concierge-adapter.ts) | **Live in `g-makris.com v2.17.0` (`CommandMenu` Guide + WebMCP `guide_visitor_intent`)** — Strategy / Adapter pattern for the `€0` deterministic site navigator (`EN`/`EL`/`ES`) cleanly swappable to grounded LLM RAG. |
-| [`docs/ARCHITECTURE_SAMPLE.md`](./docs/ARCHITECTURE_SAMPLE.md) | System architecture brief covering Cloud Firestore `30s`-TTL SSR + offline build fallback, Rule 0 UI reuse, `8` bespoke template navigation architectures, WCAG `2.3` accessibility parity, and zero-cost `qa:gate` CI. |
+| [`docs/ARCHITECTURE_SAMPLE.md`](./docs/ARCHITECTURE_SAMPLE.md) | System architecture brief covering Cloud Firestore `30s`-TTL SSR + offline build fallback, Rule 0 UI reuse, `8` bespoke template navigation architectures, WCAG `2.3` accessibility parity, and zero-cost `qa:gate` + `qa:ui` Playwright CI, and `/rss.xml` feed. |
 | [`tests/sample.test.mjs`](./tests/sample.test.mjs) | Dependency-free Node automated unit verification (`npm test`). |
 
 ---
@@ -36,7 +36,7 @@ This repository serves as both the **public organization profile** and an **open
 
 ---
 
-## Live Platform Snapshot (`g-makris.com` — `v2.18.0`)
+## Live Platform Snapshot (`g-makris.com` — `v2.19.0`)
 
 - **Consolidated Two-Hub Architecture:**
   - [`/work`](https://g-makris.com/work) (**`130` unified entries**): `44` Case Studies (live platforms, historical client architectures, and private R&D prototypes with interactive Before/After evolution) + `86` versioned Technical Articles, connected via symmetric *Case Study ↔ Story* callouts and permanent `308` continuity from legacy `/portfolio/*` and `/blog/*` routes.
