@@ -1,9 +1,9 @@
 {
   "name": "g-makris-public-sample",
-  "version": "2.19.2",
+  "version": "2.20.0",
   "private": true,
   "type": "module",
-  "description": "Public profile & engineering architecture sample for gerasimosmakris98 (g-makris.com v2.19.2)",
+  "description": "Public profile & engineering architecture sample for gerasimosmakris98 (g-makris.com v2.20.0)",
   "engines": {
     "node": ">=22.0.0"
   },
